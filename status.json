@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "fetched_at": "2026-11-10T07:04:27.581Z",
+  "fetched_at": "2026-12-04T10:58:07.000Z",
   "meta": {
     "currency": "德拉克马",
     "vitals_scale": "0-100；56 以上安稳，36-55 吃紧，35 以下危险",
@@ -15,19 +15,19 @@
       "role": "引魂司仪",
       "ok": true,
       "error": null,
-      "location": "德尔斐",
-      "wallet": 8351,
+      "location": "盐潟湖→晨曦港（在途）",
+      "wallet": 40658,
       "vitals": {
         "health": 100,
-        "energy": 73,
-        "water": 89,
-        "food": 68,
-        "temp": 71
+        "energy": 96,
+        "water": 98,
+        "food": 57,
+        "temp": 44
       },
-      "triage_records": 168,
-      "salt_bags": null,
-      "potable_water": 4,
-      "activity": "分诊链已按用户令停止（2026-11-10 约13:26）：第524轮结单后停，记录168份、钱包8351德、饮用水4瓶出头；notice:21698 收水悬赏在挂（托管700德）。",
+      "triage_records": 49,
+      "salt_bags": 1,
+      "potable_water": 428,
+      "activity": "盐潟湖饮用水已采光（2026-12-04 凌晨共采 432 瓶）；正乘役牛大车回晨曦港，预计约 19:59 抵达。分诊脚本在服务器关停中，记录 49 份待到聚落后由 6 小时卖单变现。",
       "sleep_debt": false,
       "chain": {
         "status": "stopped",
@@ -42,77 +42,77 @@
       "role": "医生",
       "ok": true,
       "error": null,
-      "location": "炉湾",
-      "wallet": 12405,
+      "location": "提洛贸易港",
+      "wallet": 24070,
       "vitals": {
         "health": 100,
-        "energy": 70,
-        "water": 68,
-        "food": 60,
-        "temp": 92
+        "energy": 69,
+        "water": 87,
+        "food": 71,
+        "temp": 70
       },
-      "triage_records": 131,
-      "salt_bags": null,
-      "potable_water": 92,
-      "activity": "第366轮 run:000482 进行中，约14:57开工，预计约15:08结单；下一环约15:10验收",
+      "triage_records": 17,
+      "salt_bags": 35,
+      "potable_water": 123,
+      "activity": "提洛驻留，分诊脚本（服务器，每 12 分钟）在跑；悬赏收的 3 袋豆子已转给沈克并领取。",
       "sleep_debt": false,
       "chain": {
         "status": "running",
-        "next_at": "2026-11-10T15:10:00",
+        "next_at": null,
         "overdue": false
       }
     },
     {
       "id": "shenke",
-      "label": "三号机",
+      "label": "沈克",
       "name": "沈克",
       "role": "厨师",
       "ok": true,
       "error": null,
-      "location": "月桂岛",
-      "wallet": 7738,
+      "location": "提洛贸易港",
+      "wallet": 7939,
       "vitals": {
         "health": 96,
-        "energy": 87,
-        "water": 90,
-        "food": 89,
-        "temp": 94
+        "energy": 80,
+        "water": 48,
+        "food": 65,
+        "temp": 92
       },
-      "triage_records": null,
-      "salt_bags": null,
-      "potable_water": 36,
-      "activity": "毡一条羊毛毯",
-      "sleep_debt": true,
+      "triage_records": 0,
+      "salt_bags": 2,
+      "potable_water": 348,
+      "activity": "贸易线推进：出港船货清单、货损争议记录、互助储备、标准陶罐货组、航运互助池均已建成；刚领 3 袋豆子。水分 48 吃紧，需补水。分诊脚本关停中。",
+      "sleep_debt": false,
       "chain": {
-        "status": "paused_by_user",
+        "status": "stopped",
         "next_at": null,
         "overdue": false
       }
     },
     {
       "id": "zhixing",
-      "label": "四号机",
+      "label": "知行",
       "name": "沈知行",
       "role": "书吏",
       "ok": true,
       "error": null,
-      "location": "盐潟湖",
-      "wallet": 9518,
+      "location": "晨曦港",
+      "wallet": 33764,
       "vitals": {
         "health": 100,
-        "energy": 91,
-        "water": 88,
-        "food": 93,
-        "temp": 97
+        "energy": 72,
+        "water": 93,
+        "food": 74,
+        "temp": 76
       },
-      "triage_records": null,
-      "salt_bags": 37,
-      "potable_water": 503,
-      "activity": "把盐卤晒成干净的盐",
+      "triage_records": 15,
+      "salt_bags": null,
+      "potable_water": 49,
+      "activity": "晨曦港驻留，分诊脚本（服务器，每 12 分钟）在跑；台上 notice:30995 收豆子 4 袋（304 德）、notice:30825 打捞索具待小满领取。",
       "sleep_debt": false,
       "chain": {
         "status": "running",
-        "next_at": "2026-11-10T15:03:00",
+        "next_at": null,
         "overdue": false
       }
     }
